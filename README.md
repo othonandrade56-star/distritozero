@@ -1,4 +1,4 @@
-# distritozero.github.io
+# distritozero
 <!doctype html>
 <html lang="pt-BR">
 <head>
